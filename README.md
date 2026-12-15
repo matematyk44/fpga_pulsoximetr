@@ -22,9 +22,9 @@ Project on FPGA board conected with max30102 modul thought I2C. It displays hear
 
 ### Functional Requirements
 
-* \[ reading corect value thought fotodiode] Requirement 1
-* \[ doing required computations ] Requirement 2
-* \[ displaying results ] Requirement 3
+* \[ ] reading corect value thought fotodiode
+* \[ ] doing required computations
+* \[ ] displaying results
 
 ### Optional Features
 
