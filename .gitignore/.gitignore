@@ -1,0 +1,44 @@
+# Symulacja (Icarus Verilog, ModelSim, Vivado XSim)
+*.vcd
+*.vvp
+*.wlf
+transcript
+vsim.stacktrace.vstf
+xsim.dir/
+
+# Xilinx Vivado & ISE
+*.jou
+*.log
+*.str
+*.cache/
+*.hw/
+*.ip_user_files/
+*.runs/
+*.sim/
+*.gen/
+.Xil/
+
+# Intel / Altera Quartus
+db/
+incremental_db/
+output_files/
+simulation/
+*.qws
+*.rpt
+*.smsg
+*.summary
+*.done
+*.pin
+*.sof
+*.pof
+
+# Gowin EDA & Lattice
+impl/
+*.gprj.user
+*.fs
+*.bit
+*.jed
+
+# Systemowe
+.DS_Store
+Thumbs.db
